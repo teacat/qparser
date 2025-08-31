@@ -2,21 +2,6 @@
 
 The library parses search query (e.g. `title:"hello world" limit:42`) to struct with plain text fallback 😎.
 
-## Table of Contents
-
-- [Installation](#installation)
-- [Functions](#functions)
-- [Field Types](#field-types)
-- [Struct Tags](#struct-tags)
-- [Examples](#examples)
-    - [Basic Parsing](#basic-parsing)
-    - [Fallback Parsing](#fallback-parsing)
-    - [Enhanced Fallback Parsing](#enhanced-fallback-parsing)
-    - [Numeric Parsing](#numeric-parsing)
-    - [Slice Parsing](#slice-parsing)
-    - [Time Parsing](#time-parsing)
-    - [Boolean Parsing](#boolean-parsing)
-
 ```go
 package main
 
@@ -55,6 +40,21 @@ func main() {
 ```bash
 $ go get -u github.com/teacat/qparser
 ```
+
+## Table of Contents
+
+- [Installation](#installation)
+- [Functions](#functions)
+- [Field Types](#field-types)
+- [Struct Tags](#struct-tags)
+- [Examples](#examples)
+    - [Basic Parsing](#basic-parsing)
+    - [Fallback Parsing](#fallback-parsing)
+    - [Enhanced Fallback Parsing](#enhanced-fallback-parsing)
+    - [Numeric Parsing](#numeric-parsing)
+    - [Slice Parsing](#slice-parsing)
+    - [Time Parsing](#time-parsing)
+    - [Boolean Parsing](#boolean-parsing)
 
 ## Functions
 
